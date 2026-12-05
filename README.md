@@ -134,7 +134,7 @@ Mengakses `http://localhost/lab10_php_oop/tes_db.php` untuk memverifikasi koneks
 ### D. Struktur Direktori, Template & Routing (404)
 Menguji pemisahan layout (`header`, `sidebar`, `footer`) serta menguji rute tidak terdaftar pada `http://localhost/lab10_php_oop/admin/rahasia` untuk memastikan router mengembalikan status `404`.
 
-![Struktur Direktori](screenshots/struktur_direktori.jpg)
+
 ![Routing 404] <img width="1366" height="768" alt="Screenshot (251)" src="https://github.com/user-attachments/assets/8491a622-3a4b-4acb-8250-7d645b8f27e6" />
 
 
