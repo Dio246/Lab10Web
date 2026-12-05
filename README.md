@@ -109,7 +109,8 @@ Aplikasi menggunakan *whitelist routing* melalui `index.php` dengan pola URL `ht
 ### A. Praktik Class `Mobil` & Latihan 1 (`Mahasiswa`)
 Mengakses `http://localhost/lab10_php_oop/mobil.php` dan `http://localhost/lab10_php_oop/mahasiswa.php` untuk membuktikan pembuatan beberapa *object* dari satu *class* bersifat independen.
 
-![Class Mobil](screenshots/Screenshot%20(235).jpg)
+![Class Mobil](<img width="1366" height="768" alt="Screenshot (235)" src="https://github.com/user-attachments/assets/5edf44dc-5bc4-4bec-bd3c-e94ce9b5faa9" />
+)
 ![Latihan 1 Mahasiswa](screenshots/Screenshot%20(236).jpg)
 
 ### B. Class `Form` & Penggunaan `Form` (Latihan 2)
