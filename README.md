@@ -111,39 +111,52 @@ Mengakses `http://localhost/lab10_php_oop/mobil.php` dan `http://localhost/lab10
 
 ![Class Mobil] <img width="1366" height="768" alt="Screenshot (235)" src="https://github.com/user-attachments/assets/2fe01b4f-758c-45d0-93e2-3a973c467901" />
 
-![Latihan 1 Mahasiswa](screenshots/Screenshot%20(236).jpg)
+![Latihan 1 Mahasiswa] <img width="1366" height="768" alt="Screenshot (236)" src="https://github.com/user-attachments/assets/6892cbc2-97f4-4913-8f7c-d59909c4d93a" />
+
 
 ### B. Class `Form` & Penggunaan `Form` (Latihan 2)
 Mengakses `http://localhost/lab10_php_oop/form_input.php` untuk menguji rendering field `text`, `date`, `password`, `radio`, `select`, `checkbox`, dan `textarea` beserta nilai *default*, lalu mengirim data ke `simpan_form.php`.
 
-![Form Input Mahasiswa](screenshots/Screenshot%20(238).jpg)
-![Pengisian Form Mahasiswa](screenshots/Screenshot%20(239).jpg)
-![Hasil Input Form](screenshots/Screenshot%20(240).jpg)
+![Form Input Mahasiswa] <img width="1366" height="768" alt="Screenshot (238)" src="https://github.com/user-attachments/assets/f0968861-dd11-45ed-93b8-3a70f0b6d277" />
+
+![Pengisian Form Mahasiswa] <img width="1366" height="768" alt="Screenshot (239)" src="https://github.com/user-attachments/assets/a366afb1-01b7-4fa2-b37b-1781f3945218" />
+
+![Hasil Input Form] <img width="1366" height="768" alt="Screenshot (240)" src="https://github.com/user-attachments/assets/26f754bc-54e7-4383-aafb-9b66df00ac85" />
+
 
 ### C. Koneksi `Database` (Latihan 3) & Integrasi Form-Database
 Mengakses `http://localhost/lab10_php_oop/tes_db.php` untuk memverifikasi koneksi MySQLi serta `tambah_user.php` untuk menguji penyimpanan data dari form ke tabel `users`.
 
-![Koneksi Database Berhasil](screenshots/Screenshot%20(242).jpg)
-![Integrasi Form dan Database](screenshots/Screenshot%20(243).jpg)
+![Koneksi Database Berhasil] <img width="1366" height="768" alt="Screenshot (242)" src="https://github.com/user-attachments/assets/8d752c23-1175-45f1-a1dc-0ee2e9b774f9" />
+
+![Integrasi Form dan Database] <img width="1366" height="768" alt="Screenshot (243)" src="https://github.com/user-attachments/assets/befc8367-cce1-462b-88e5-31eaa5e44654" />
 
 ### D. Struktur Direktori, Template & Routing (404)
 Menguji pemisahan layout (`header`, `sidebar`, `footer`) serta menguji rute tidak terdaftar pada `http://localhost/lab10_php_oop/admin/rahasia` untuk memastikan router mengembalikan status `404`.
 
 ![Struktur Direktori](screenshots/struktur_direktori.jpg)
-![Routing 404](screenshots/Screenshot%20(251).jpg)
+![Routing 404] <img width="1366" height="768" alt="Screenshot (251)" src="https://github.com/user-attachments/assets/8491a622-3a4b-4acb-8250-7d645b8f27e6" />
+
 
 ### E. Hasil Pengujian CRUD Modular
 1. **Read (`user/index`):** Menampilkan daftar data user yang tersimpan di database.  
-   ![Daftar User](screenshots/Screenshot%20(244).jpg)
+   ![Daftar User] <img width="1366" height="768" alt="Screenshot (244)" src="https://github.com/user-attachments/assets/c706f53f-d5d6-4c84-80b0-4b92f9f6affb" />
+
 2. **Create (`user/tambah`):** Menambahkan data user baru melalui form modular hingga tampil di tabel.  
-   ![Tambah User](screenshots/Screenshot%20(245).jpg)
-   ![Hasil Tambah User](screenshots/Screenshot%20(246).jpg)
+   ![Tambah User] <img width="1366" height="768" alt="Screenshot (245)" src="https://github.com/user-attachments/assets/8b1e7c48-0509-4ad3-9030-06de588c16c6" />
+
+   ![Hasil Tambah User] <img width="1366" height="768" alt="Screenshot (246)" src="https://github.com/user-attachments/assets/7e8377f4-6d85-43e9-97fa-ee657d8e7bc5" />
+
 3. **Update (`user/ubah?id=1`):** Mengubah data pengguna yang dipilih dengan nilai awal otomatis terisi di form.  
-   ![Ubah User](screenshots/Screenshot%20(247).jpg)
-   ![Hasil Ubah User](screenshots/Screenshot%20(248).jpg)
+   ![Ubah User] <img width="1366" height="768" alt="Screenshot (247)" src="https://github.com/user-attachments/assets/b78646f1-48d2-4d20-8176-848a551260ac" />
+
+   ![Hasil Ubah User] <img width="1366" height="768" alt="Screenshot (248)" src="https://github.com/user-attachments/assets/8b361564-cefa-429e-badc-7f757b4f3a88" />
+
 4. **Delete (`user/hapus?id=...`):** Konfirmasi penghapusan data dan pembaruan daftar tabel setelah data dihapus.  
-   ![Konfirmasi Hapus User](screenshots/Screenshot%20(249).jpg)
-   ![Hasil Hapus User](screenshots/Screenshot%20(250).jpg)
+   ![Konfirmasi Hapus User] <img width="1366" height="768" alt="Screenshot (249)" src="https://github.com/user-attachments/assets/0cfef739-398a-476f-8567-dbdb2d9059c8" />
+
+   ![Hasil Hapus User] <img width="1366" height="768" alt="Screenshot (250)" src="https://github.com/user-attachments/assets/ed3d71a0-7089-4951-be9d-88f3c2abaae7" />
+
 
 ---
 
